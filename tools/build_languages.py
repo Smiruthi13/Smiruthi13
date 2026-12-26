@@ -7,14 +7,12 @@ from pathlib import Path
 
 OUT = Path(__file__).resolve().parent.parent / "docs" / "languages.svg"
 
-# Bytes per language summed over my public repos (GitHub languages API, Dec 2026).
+# Only languages I want to show. Bytes per language summed over my public repos (GitHub languages API, Dec 2026).
 LANGUAGES = [
     ("Python", 547902, "#4b8bbe", "#ffd43b"),
     ("JavaScript", 532426, "#f7df1e", "#b8860b"),
     ("HTML", 221705, "#f06529", "#8f2f10"),
     ("CSS", 52895, "#5a9bf0", "#7a4fd0"),
-    ("SQL", 1496, "#6fb7c9", "#2f5f74"),
-    ("PowerShell", 652, "#7c9cf5", "#2c3f8f"),
 ]
 
 
@@ -22,7 +20,7 @@ def languages():
     """Planet radius follows sqrt(bytes), so area is proportional to code volume above a minimum size."""
     top = LANGUAGES[0][1]
     total = sum(l[1] for l in LANGUAGES)
-    xs = [88, 262, 424, 562, 682, 806]
+    xs = [88, 272, 440, 580]
     parts = []
     for i, ((name, size, a, b), x) in enumerate(zip(LANGUAGES, xs)):
         r = max(13, 66 * math.sqrt(size / top))
@@ -37,7 +35,7 @@ def languages():
 <circle r="{r:.1f}" fill="{a}"/><g clip-path="url(#c{i})">{bands}<circle cx="{r * .45:.1f}" cy="{r * .35:.1f}" r="{r * 1.35:.1f}" fill="none" stroke="#140d2e" stroke-width="{r * .7:.1f}" opacity=".22"/></g>
 <text y="104" class="n">{name}</text><text y="126" class="p">{label}</text></g>""")
     desc = ", ".join(f"{n} {s / total * 100:.1f} percent" for n, s, *_ in LANGUAGES)
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 226" role="img" aria-labelledby="t d">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 226" role="img" aria-labelledby="t d">
 <title id="t">Languages I use, as planets sized by how much code I have written in each</title><desc id="d">{desc}</desc>
 <style>text{{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;text-anchor:middle}}.n{{font-size:18px;font-weight:600;fill:#2b2150}}.p{{font-size:14px;fill:#5d5380}}
 .o{{animation:o linear infinite}}@keyframes o{{to{{transform:rotate(360deg)}}}}

@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 226" role="img" aria-labelledby="t d">
-<title id="t">Languages I use, as planets sized by how much code I have written in each</title><desc id="d">Python 40.4 percent, JavaScript 39.2 percent, HTML 16.3 percent, CSS 3.9 percent, SQL 0.1 percent, PowerShell 0.0 percent</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 226" role="img" aria-labelledby="t d">
+<title id="t">Languages I use, as planets sized by how much code I have written in each</title><desc id="d">Python 40.4 percent, JavaScript 39.3 percent, HTML 16.4 percent, CSS 3.9 percent</desc>
 <style>text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;text-anchor:middle}.n{font-size:18px;font-weight:600;fill:#2b2150}.p{font-size:14px;fill:#5d5380}
 .o{animation:o linear infinite}@keyframes o{to{transform:rotate(360deg)}}
 @media(prefers-color-scheme:dark){.n{fill:#f3f0fa}.p{fill:#b3a9d6}}@media(prefers-reduced-motion:reduce){.o{animation:none}}</style>
@@ -7,25 +7,17 @@
 <circle r="78.0" fill="none" stroke="#8878c0" stroke-width="1.2" stroke-dasharray="2 6"/>
 <g class="o" style="animation-duration:8s"><circle cx="78.0" r="4" fill="#ffc65c"/></g>
 <circle r="66.0" fill="#4b8bbe"/><g clip-path="url(#c0)"><path d="M-73 -30Q0 -15 73 -38" stroke="#ffd43b" stroke-width="10.6" fill="none" opacity=".55"/><path d="M-73 3Q0 18 73 -5" stroke="#ffd43b" stroke-width="15.8" fill="none" opacity=".55"/><path d="M-73 36Q0 51 73 28" stroke="#ffd43b" stroke-width="9.2" fill="none" opacity=".55"/><circle cx="29.7" cy="23.1" r="89.1" fill="none" stroke="#140d2e" stroke-width="46.2" opacity=".22"/></g>
-<text y="104" class="n">Python</text><text y="126" class="p">40%</text></g><g transform="translate(262 88)"><clipPath id="c1"><circle r="65.1"/></clipPath>
+<text y="104" class="n">Python</text><text y="126" class="p">40%</text></g><g transform="translate(272 88)"><clipPath id="c1"><circle r="65.1"/></clipPath>
 <circle r="77.1" fill="none" stroke="#8878c0" stroke-width="1.2" stroke-dasharray="2 6"/>
 <g class="o" style="animation-duration:11s"><circle cx="77.1" r="4" fill="#ffc65c"/></g>
 <circle r="65.1" fill="#f7df1e"/><g clip-path="url(#c1)"><path d="M-72 -29Q0 -15 72 -37" stroke="#b8860b" stroke-width="10.4" fill="none" opacity=".55"/><path d="M-72 3Q0 18 72 -5" stroke="#b8860b" stroke-width="15.6" fill="none" opacity=".55"/><path d="M-72 36Q0 50 72 28" stroke="#b8860b" stroke-width="9.1" fill="none" opacity=".55"/><circle cx="29.3" cy="22.8" r="87.8" fill="none" stroke="#140d2e" stroke-width="45.5" opacity=".22"/></g>
-<text y="104" class="n">JavaScript</text><text y="126" class="p">39%</text></g><g transform="translate(424 88)"><clipPath id="c2"><circle r="42.0"/></clipPath>
+<text y="104" class="n">JavaScript</text><text y="126" class="p">39%</text></g><g transform="translate(440 88)"><clipPath id="c2"><circle r="42.0"/></clipPath>
 <circle r="54.0" fill="none" stroke="#8878c0" stroke-width="1.2" stroke-dasharray="2 6"/>
 <g class="o" style="animation-duration:14s"><circle cx="54.0" r="4" fill="#ffc65c"/></g>
 <circle r="42.0" fill="#f06529"/><g clip-path="url(#c2)"><path d="M-46 -19Q0 -10 46 -24" stroke="#8f2f10" stroke-width="6.7" fill="none" opacity=".55"/><path d="M-46 2Q0 11 46 -3" stroke="#8f2f10" stroke-width="10.1" fill="none" opacity=".55"/><path d="M-46 23Q0 32 46 18" stroke="#8f2f10" stroke-width="5.9" fill="none" opacity=".55"/><circle cx="18.9" cy="14.7" r="56.7" fill="none" stroke="#140d2e" stroke-width="29.4" opacity=".22"/></g>
-<text y="104" class="n">HTML</text><text y="126" class="p">16%</text></g><g transform="translate(562 88)"><clipPath id="c3"><circle r="20.5"/></clipPath>
+<text y="104" class="n">HTML</text><text y="126" class="p">16%</text></g><g transform="translate(580 88)"><clipPath id="c3"><circle r="20.5"/></clipPath>
 <circle r="32.5" fill="none" stroke="#8878c0" stroke-width="1.2" stroke-dasharray="2 6"/>
 <g class="o" style="animation-duration:17s"><circle cx="32.5" r="4" fill="#ffc65c"/></g>
 <circle r="20.5" fill="#5a9bf0"/><g clip-path="url(#c3)"><path d="M-23 -9Q0 -5 23 -12" stroke="#7a4fd0" stroke-width="3.3" fill="none" opacity=".55"/><path d="M-23 1Q0 6 23 -1" stroke="#7a4fd0" stroke-width="4.9" fill="none" opacity=".55"/><path d="M-23 11Q0 16 23 9" stroke="#7a4fd0" stroke-width="2.9" fill="none" opacity=".55"/><circle cx="9.2" cy="7.2" r="27.7" fill="none" stroke="#140d2e" stroke-width="14.4" opacity=".22"/></g>
-<text y="104" class="n">CSS</text><text y="126" class="p">4%</text></g><g transform="translate(682 88)"><clipPath id="c4"><circle r="13.0"/></clipPath>
-<circle r="25.0" fill="none" stroke="#8878c0" stroke-width="1.2" stroke-dasharray="2 6"/>
-<g class="o" style="animation-duration:20s"><circle cx="25.0" r="4" fill="#ffc65c"/></g>
-<circle r="13.0" fill="#6fb7c9"/><g clip-path="url(#c4)"><path d="M-14 -6Q0 -3 14 -7" stroke="#2f5f74" stroke-width="2.1" fill="none" opacity=".55"/><path d="M-14 1Q0 4 14 -1" stroke="#2f5f74" stroke-width="3.1" fill="none" opacity=".55"/><path d="M-14 7Q0 10 14 6" stroke="#2f5f74" stroke-width="1.8" fill="none" opacity=".55"/><circle cx="5.9" cy="4.5" r="17.6" fill="none" stroke="#140d2e" stroke-width="9.1" opacity=".22"/></g>
-<text y="104" class="n">SQL</text><text y="126" class="p">under 1%</text></g><g transform="translate(806 88)"><clipPath id="c5"><circle r="13.0"/></clipPath>
-<circle r="25.0" fill="none" stroke="#8878c0" stroke-width="1.2" stroke-dasharray="2 6"/>
-<g class="o" style="animation-duration:23s"><circle cx="25.0" r="4" fill="#ffc65c"/></g>
-<circle r="13.0" fill="#7c9cf5"/><g clip-path="url(#c5)"><path d="M-14 -6Q0 -3 14 -7" stroke="#2c3f8f" stroke-width="2.1" fill="none" opacity=".55"/><path d="M-14 1Q0 4 14 -1" stroke="#2c3f8f" stroke-width="3.1" fill="none" opacity=".55"/><path d="M-14 7Q0 10 14 6" stroke="#2c3f8f" stroke-width="1.8" fill="none" opacity=".55"/><circle cx="5.9" cy="4.5" r="17.6" fill="none" stroke="#140d2e" stroke-width="9.1" opacity=".22"/></g>
-<text y="104" class="n">PowerShell</text><text y="126" class="p">under 1%</text></g>
+<text y="104" class="n">CSS</text><text y="126" class="p">4%</text></g>
 </svg>

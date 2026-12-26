@@ -5,7 +5,7 @@
 <h2 align="center">🪐 Languages</h2>
 
 <p align="center">
-  <img src="docs/languages.svg" width="780" alt="My languages as planets, sized by how much code I have written: Python 40%, JavaScript 39%, HTML 16%, CSS 4%, SQL and PowerShell under 1%">
+  <img src="docs/languages.svg" width="620" alt="My languages as planets, sized by how much code I have written: Python 40%, JavaScript 39%, HTML 16%, CSS 4%">
 </p>
 
 <p align="center">
