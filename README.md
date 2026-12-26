@@ -1,18 +1,110 @@
-<h1 align="center">Hi, I'm Smiruthi 🚀</h1>
+<img src="docs/banner.svg" width="100%" alt="Smiruthi. I build AI tools, web apps, computer vision projects and drone simulations.">
 
-<p align="center">I build AI tools, web apps and simulations.</p>
+<table>
+<tr>
+<td width="60%" valign="middle" align="center">
 
-<h2 align="center">🪐 Languages</h2>
+### AI tools, web apps and computer vision
+
+Open a project below, or stay and play a game.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Smiruthi13?tab=repositories)
+[![NOVA demo](https://img.shields.io/badge/NOVA_demo-5B2A86?style=for-the-badge&logo=render&logoColor=white)](https://nova-demo-vrtv.onrender.com)
+[![Play my games](https://img.shields.io/badge/Play_my_games-E8476F?style=for-the-badge&logo=github&logoColor=white)](https://smiruthi13.github.io/Smiruthi13/)
+
+</td>
+<td width="40%" align="center" valign="middle">
+
+<img src="docs/launch.svg" width="100%" alt="A rocket lifting off from a laptop running code">
+
+</td>
+</tr>
+</table>
+
+---
+
+## 👋 About me
+
+```python
+class Smiruthi:
+    def __init__(self):
+        self.username = "Smiruthi13"
+        self.languages = ["Python", "JavaScript", "HTML", "CSS"]
+        self.current_focus = ["AI tools", "Full-stack web apps", "Computer vision"]
+        self.projects = ["NOVA", "ZooGuard", "Petal & Crumb", "CareerSpring"]
+
+    def say_hi(self):
+        print("Thanks for dropping by! Stay and play a game.")
+
+me = Smiruthi()
+me.say_hi()
+```
+
+---
+
+## 🛠️ Tech stack
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+
+### Backend and database
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### Machine learning and vision
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+
+### Tools
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🪐 My language solar system
 
 <p align="center">
   <img src="docs/languages.svg" width="620" alt="My languages as planets, sized by how much code I have written: Python 40%, JavaScript 39%, HTML 16%, CSS 4%">
 </p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=fastapi,postgres,docker,react,vite,opencv,pytorch,sklearn,githubactions" alt="FastAPI, PostgreSQL, Docker, React, Vite, OpenCV, PyTorch, scikit-learn and GitHub Actions">
-</p>
+<p align="center">Each planet is sized by how much code I've written in that language.</p>
 
-<h2 align="center">🕹️ Play in your browser</h2>
+---
+
+## 🚀 What I've built
+
+| Project | What it does | Built with | Try it |
+| :-- | :-- | :-- | :-- |
+| [**NOVA**](https://github.com/Smiruthi13/nova-organizational-intelligence) | Turns a team's documents into a searchable memory that answers with verified citations | Python, FastAPI, PostgreSQL | [Live demo](https://nova-demo-vrtv.onrender.com) (allow 30 seconds to wake up) |
+| [**ZooGuard**](https://github.com/Smiruthi13/zooguard) | Simulates five drones working together to find an escaped tiger | Python, scikit-learn, React | [Live demo](https://zooguard.vercel.app) |
+| [**Petal & Crumb**](https://github.com/Smiruthi13/bouquet_website) | Lets you design a bouquet or cupcakes and send them as a link | React, Vite | [Live site](https://bouquet-website-ten.vercel.app) |
+| [**Image Processing**](https://github.com/Smiruthi13/Image-Processing) | Six computer vision projects, from edge detection to YOLO | Python, OpenCV, PyTorch | [Code](https://github.com/Smiruthi13/Image-Processing) |
+| [**CareerSpring**](https://github.com/Smiruthi13/CareerSpring) | A responsive website for a career coaching practice | HTML, CSS, JavaScript | [Live site](https://careerspring-sigma.vercel.app) |
+
+---
+
+## 🕹️ Play in your browser
 
 <p align="center">Three free games. Nothing to install and no sign-in. Stuck on a level? Click <b>Show answer</b> under any game.</p>
 
@@ -41,7 +133,13 @@
 2. Watch the lists update as you type. Green is correct, red still needs work, and the matched text is highlighted.
 3. The level is solved when every signal is green. Open **Show a hint** if you get stuck.
 
-<h2 align="center">🟡 Pac-Man Contribution Graph</h2>
+---
+
+## 📈 Contribution activity
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Smiruthi13&theme=github_dark" width="100%" alt="Chart of my GitHub contributions over the last year">
+</p>
 
 <picture>
   <source
@@ -55,3 +153,18 @@
     src="https://raw.githubusercontent.com/Smiruthi13/Smiruthi13/output/pacman-contribution-graph.svg"
     width="100%">
 </picture>
+
+---
+
+<div align="center">
+
+## 🤝 Let's connect
+
+Have an idea or found a bug in one of my projects? Open an issue on its repo, or follow along here.
+
+[![Follow me](https://img.shields.io/badge/Follow_me-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Smiruthi13)
+![Profile views](https://komarev.com/ghpvc/?username=Smiruthi13&color=8d4be0&style=for-the-badge)
+
+<img src="docs/footer.svg" width="100%" alt="Thanks for visiting!">
+
+</div>
