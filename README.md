@@ -1,4 +1,4 @@
-<img src="docs/banner.svg" width="100%" alt="Smiruthi. I build AI tools, web apps, computer vision projects and drone simulations.">
+<img src="docs/banner.svg" width="100%" alt="Smiruthi. I build AI tools, web applications, computer vision projects and  simulations.">
 
 <table>
 <tr>
