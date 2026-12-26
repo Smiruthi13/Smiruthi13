@@ -1,15 +1,16 @@
-<img src="docs/banner.svg" width="100%" alt="Smiruthi. I build AI tools, web applications, computer vision projects and  simulations.">
+<img src="docs/banner.svg" width="100%" alt="Smiruthi. I build AI tools, web applications, computer vision projects and simulations.">
 
 <table>
 <tr>
 <td width="60%" valign="middle" align="center">
 
-### AI tools, web app and computer vision
+### AI tools, web applications and computer vision
 
 Connect with me in Linkedin
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Smiruthi13?tab=repositories)
 [![Linkedin](https://img.shields.io/badge/Linkedin-5B2A86?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/smiruthims)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jayathirthansmiruthi@gmail.com)
 [![Play my games](https://img.shields.io/badge/Play_my_games-E8476F?style=for-the-badge&logo=github&logoColor=white)](https://smiruthi13.github.io/Smiruthi13/)
 
 </td>
@@ -30,7 +31,7 @@ class Smiruthi:
     def __init__(self):
         self.username = "Smiruthi13"
         self.languages = ["Python", "JavaScript", "HTML", "CSS"]
-        self.current_focus = ["AI tools", "Full-stack web apps", "Computer vision"]
+        self.current_focus = ["AI tools", "Full-stack web applications", "Computer vision"]
         self.projects = ["NOVA", "ZooGuard", "Petal & Crumb", "CareerSpring"]
 
     def say_hi(self):
@@ -160,8 +161,9 @@ me.say_hi()
 
 ## 🤝 Let's connect
 
-Have an idea or found a bug in one of my projects? Open an issue on its repo, or follow along here.
+Have an idea or found a bug in one of my projects? Email me at [jayathirthansmiruthi@gmail.com](mailto:jayathirthansmiruthi@gmail.com), or open an issue on its repo.
 
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jayathirthansmiruthi@gmail.com)
 [![Follow me](https://img.shields.io/badge/Follow_me-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Smiruthi13)
 ![Profile views](https://komarev.com/ghpvc/?username=Smiruthi13&color=8d4be0&style=for-the-badge)
 
