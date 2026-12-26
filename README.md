@@ -6,10 +6,10 @@
 
 ### AI tools, web apps and computer vision
 
-Open a project below, or stay and play a game.
+Connect with me in Linkedin
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Smiruthi13?tab=repositories)
-[![NOVA demo](https://img.shields.io/badge/NOVA_demo-5B2A86?style=for-the-badge&logo=render&logoColor=white)](https://nova-demo-vrtv.onrender.com)
+[![Linkedin](https://img.shields.io/badge/Linkedin-5B2A86?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/smiruthims)
 [![Play my games](https://img.shields.io/badge/Play_my_games-E8476F?style=for-the-badge&logo=github&logoColor=white)](https://smiruthi13.github.io/Smiruthi13/)
 
 </td>
