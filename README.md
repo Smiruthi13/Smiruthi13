@@ -4,7 +4,7 @@
 <tr>
 <td width="60%" valign="middle" align="center">
 
-### AI tools, web apps and computer vision
+### AI tools, web app and computer vision
 
 Connect with me in Linkedin
 
