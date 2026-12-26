@@ -4,11 +4,11 @@
 export const DT = 1 / 120;
 export const FIELD = { w: 960, h: 540 };
 export const SHOTS = [
-  { name: "Around the giant", start: [90, 270], goal: [870, 270], bodies: [{ x: 480, y: 270, r: 46, m: 3.2e6 }] },
-  { name: "Behind the moon", start: [90, 440], goal: [560, 110], bodies: [{ x: 420, y: 270, r: 52, m: 4e6 }, { x: 560, y: 200, r: 20, m: 4e5 }] },
-  { name: "Thread the pair", start: [90, 270], goal: [880, 430], bodies: [{ x: 400, y: 160, r: 40, m: 3e6 }, { x: 610, y: 370, r: 40, m: 3e6 }] },
-  { name: "Moving moon", start: [90, 110], goal: [860, 460], bodies: [{ x: 480, y: 270, r: 40, m: 3e6 }, { x: 480, y: 270, r: 16, m: 7e5, orbit: 140, period: 5, phase: 0 }] },
-  { name: "Three-body problem", start: [90, 470], goal: [870, 90], bodies: [{ x: 330, y: 290, r: 34, m: 2.4e6 }, { x: 560, y: 150, r: 34, m: 2.4e6 }, { x: 660, y: 390, r: 34, m: 2.4e6 }] },
+  { name: "Around the giant", answer: { angle: -18, speed: 290 }, start: [90, 270], goal: [870, 270], bodies: [{ x: 480, y: 270, r: 46, m: 3.2e6 }] },
+  { name: "Behind the moon", answer: { angle: 48, speed: 320 }, start: [90, 440], goal: [560, 110], bodies: [{ x: 420, y: 270, r: 52, m: 4e6 }, { x: 560, y: 200, r: 20, m: 4e5 }] },
+  { name: "Thread the pair", answer: { angle: -34, speed: 260 }, start: [90, 270], goal: [880, 430], bodies: [{ x: 400, y: 160, r: 40, m: 3e6 }, { x: 610, y: 370, r: 40, m: 3e6 }] },
+  { name: "Moving moon", answer: { angle: -6, speed: 290 }, start: [90, 110], goal: [860, 460], bodies: [{ x: 480, y: 270, r: 40, m: 3e6 }, { x: 480, y: 270, r: 16, m: 7e5, orbit: 140, period: 5, phase: 0 }] },
+  { name: "Three-body problem", answer: { angle: -2, speed: 80 }, start: [90, 470], goal: [870, 90], bodies: [{ x: 330, y: 290, r: 34, m: 2.4e6 }, { x: 560, y: 150, r: 34, m: 2.4e6 }, { x: 660, y: 390, r: 34, m: 2.4e6 }] },
 ];
 
 export function bodyAt(b, t) {
@@ -53,13 +53,13 @@ export function step(level, p) {
 
 /* ---------- Rover: tokenizer, parser and interpreter ---------- */
 export const ROVER = [
-  { name: "First drive", par: 3, map: ["#######", "#R..*.#", "#####.#", "#####.#", "#####B#", "#######"], face: 0,
+  { name: "First drive", answer: "forward(4)\nright()\nforward(3)\n", par: 3, map: ["#######", "#R..*.#", "#####.#", "#####.#", "#####B#", "#######"], face: 0,
     hint: "Drive forward, turn, drive again.", code: "forward(4)\n" },
-  { name: "Staircase", par: 6, map: ["########", "#R*#####", "##.*####", "###.*###", "####.*##", "#####.B#", "########"], face: 0,
+  { name: "Staircase", answer: "repeat (4) {\n  forward()\n  right()\n  forward()\n  left()\n}\nforward()\n", par: 6, map: ["########", "#R*#####", "##.*####", "###.*###", "####.*##", "#####.B#", "########"], face: 0,
     hint: "The same four moves happen again and again. Use repeat.", code: "repeat (2) {\n  forward()\n  right()\n}\n" },
-  { name: "Unknown distance", par: 6, map: ["##########", "#R.......#", "########.#", "########.#", "########*#", "#B.......#", "##########"], face: 0,
+  { name: "Unknown distance", answer: "repeat (3) {\n  while (clear()) {\n    forward()\n  }\n  right()\n}\n", par: 4, map: ["##########", "#R.......#", "########.#", "########.#", "########*#", "#B.......#", "##########"], face: 0,
     hint: "Use while (clear()) to drive until something blocks the way.", code: "while (clear()) {\n  forward()\n}\n" },
-  { name: "Canyon", par: 7, map: ["#########", "#R..#...#", "###.#.#.#", "#...#.#.#", "#.###.#.#", "#...*.#B#", "#########"], face: 0,
+  { name: "Canyon", answer: "while (not base()) {\n  if (clearRight()) {\n    right()\n    forward()\n  } else if (clear()) {\n    forward()\n  } else {\n    left()\n  }\n}\n", par: 7, map: ["#########", "#R..#...#", "###.#.#.#", "#...#.#.#", "#.###.#.#", "#...*.#B#", "#########"], face: 0,
     hint: "Loop until base(). Inside, use if (clear()) and clearRight() to pick a turn.", code: "while (not base()) {\n  if (clear()) {\n    forward()\n  } else {\n    left()\n  }\n}\n" },
 ];
 
@@ -168,17 +168,17 @@ export function* run(level, program, world) {
 
 /* ---------- Regex ---------- */
 export const REGEX = [
-  { name: "Numbered missions", goal: "Match missions that have a number.", hint: "\\d matches any digit.", par: 4,
+  { name: "Numbered missions", answer: "-\\d+", goal: "Match missions that have a number.", hint: "\\d matches any digit.", par: 4,
     yes: ["apollo-11", "gemini-4", "artemis-2"], no: ["apollo", "gemini-x", "2-artemis"] },
-  { name: "Star colours", goal: "Match complete six-digit hex colours.", hint: "Anchor both ends with ^ and $, and count with {6}.", par: 15,
+  { name: "Star colours", answer: "^#[0-9a-f]{6}$", goal: "Match complete six-digit hex colours.", hint: "Anchor both ends with ^ and $, and count with {6}.", par: 14,
     yes: ["#ffc65c", "#e8476f", "#3aa6c9"], no: ["#ffc65", "ffc65c", "#nebula", "#ffc65c0"] },
-  { name: "Launch windows", goal: "Match valid 24-hour times.", hint: "Split the hours in two: 00 to 19, or 20 to 23.", par: 28,
+  { name: "Launch windows", answer: "^([01]\\d|2[0-3]):[0-5]\\d$", goal: "Match valid 24-hour times.", hint: "Split the hours in two: 00 to 19, or 20 to 23.", par: 25,
     yes: ["00:00", "19:05", "23:59"], no: ["24:00", "12:60", "7:30", "29:15"] },
-  { name: "Echoes", goal: "Match transmissions where a word is repeated back to back.", hint: "\\1 refers back to whatever group 1 captured.", par: 13,
+  { name: "Echoes", answer: "\\b(\\w+) \\1\\b", goal: "Match transmissions where a word is repeated back to back.", hint: "\\1 refers back to whatever group 1 captured.", par: 12,
     yes: ["the the signal", "go go now", "we lost lost contact"], no: ["the then signal", "go now go", "contact lost"] },
-  { name: "Clean telemetry", goal: "Match packets built only from key=number; pairs.", hint: "Put one whole pair in a group and repeat the group.", par: 13,
+  { name: "Clean telemetry", answer: "^(\\w+=\\d+;)+$", goal: "Match packets built only from key=number; pairs.", hint: "Put one whole pair in a group and repeat the group.", par: 13,
     yes: ["alt=42;", "alt=42;vel=7;", "x=1;y=2;z=3;"], no: ["alt=;", "alt=42", "alt=42;vel", "alt=42;;"] },
-  { name: "Silence the noise", goal: "Match lines that don't contain the word noise.", hint: "A negative lookahead looks like (?!...).", par: 13,
+  { name: "Silence the noise", answer: "^(?!.*noise)", goal: "Match lines that don't contain the word noise.", hint: "A negative lookahead looks like (?!...).", par: 12,
     yes: ["signal locked", "carrier at 8.4 GHz", "noi se"], no: ["noise", "signal noise", "noise floor high"] },
 ];
 

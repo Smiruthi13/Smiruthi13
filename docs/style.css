@@ -36,6 +36,8 @@ output,dd,code,textarea,.pattern,.signals li,#count{font-family:"Fira Code",Cons
 .levels .done::after{content:" ✓";color:var(--mint)}
 details{margin-top:20px;color:var(--soft)}
 summary{cursor:pointer;color:var(--text);padding-block:6px}
+.solution{margin-top:10px}
+.solution pre{font-family:"Fira Code",Consolas,monospace;font-size:.9375rem;line-height:1.6;background:var(--deep);border-radius:10px;padding:12px 14px;margin:0 0 10px;white-space:pre-wrap;overflow-wrap:anywhere}
 .how{margin:0 0 20px;color:var(--text)}
 .how+details{margin:-8px 0 20px}
 .how summary{font-weight:600}

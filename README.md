@@ -14,7 +14,7 @@
 
 <h2 align="center">🕹️ Play in your browser</h2>
 
-<p align="center">Three free games. Nothing to install and no sign-in.</p>
+<p align="center">Three free games. Nothing to install and no sign-in. Stuck on a level? Click <b>Show answer</b> under any game.</p>
 
 ### [🪐 Slingshot](https://smiruthi13.github.io/Smiruthi13/#shot)
 

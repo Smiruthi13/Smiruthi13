@@ -19,21 +19,21 @@ for (const level of SHOTS) test(`slingshot "${level.name}" is winnable but not t
   assert.ok(wins / tries < 0.25);
 });
 
+for (const level of SHOTS) test(`slingshot answer for "${level.name}" docks`, () => {
+  const p = launch(level, level.answer.angle, level.answer.speed);
+  while (p.status === "flying") step(level, p);
+  assert.equal(p.status, "docked");
+});
+
 test("the integrator conserves energy around fixed bodies", () => {
   const p = launch(SHOTS[0], 45, 200), e0 = energy(p);
   for (let i = 0; i < 240; i++) step(SHOTS[0], p);
   assert.ok(Math.abs((energy(p) - e0) / e0) < 0.01);
 });
 
-const SOLUTIONS = [
-  "forward(4)\nright()\nforward(3)",
-  "repeat (4) {\n forward()\n right()\n forward()\n left()\n}\nforward()",
-  "repeat (3) {\n while (clear()) {\n forward()\n }\n right()\n}",
-  "while (not base()) {\n if (clearRight()) {\n right()\n forward()\n } else if (clear()) {\n forward()\n } else {\n left()\n }\n}",
-];
-ROVER.forEach((level, i) => test(`rover "${level.name}" can be solved at par`, () => {
-  assert.equal(drive(level, SOLUTIONS[i]), "done");
-  assert.ok(parse(SOLUTIONS[i]).count <= level.par, `count ${parse(SOLUTIONS[i]).count}`);
+ROVER.forEach((level) => test(`rover "${level.name}" can be solved at par`, () => {
+  assert.equal(drive(level, level.answer), "done");
+  assert.equal(parse(level.answer).count, level.par);
   assert.notEqual((() => { try { return drive(level, level.code); } catch { return "error"; } })(), "done");
 }));
 
@@ -45,9 +45,8 @@ test("rover reports errors with line numbers", () => {
   assert.throws(() => drive(ROVER[0], "while (clear()) {\n}"), /never ends/);
 });
 
-const PATTERNS = ["-\\d+", "^#[0-9a-f]{6}$", "^([01]\\d|2[0-3]):[0-5]\\d$", "\\b(\\w+) \\1\\b", "^(\\w+=\\d+;)+$", "^(?!.*noise)"];
-REGEX.forEach((level, i) => test(`regex "${level.name}" can be solved at par`, () => {
-  assert.ok(checkRegex(level, PATTERNS[i]).solved);
-  assert.ok(PATTERNS[i].length <= level.par, `length ${PATTERNS[i].length}`);
+REGEX.forEach((level) => test(`regex "${level.name}" can be solved at par`, () => {
+  assert.ok(checkRegex(level, level.answer).solved);
+  assert.equal(level.answer.length, level.par);
   assert.ok(!checkRegex(level, "").solved);
 }));

@@ -34,7 +34,22 @@ function openLevel(game, i) {
   current[game] = i;
   $(`#${game} h2`).textContent = LISTS[game][i].name;
   drawLevels(game);
+  showAnswer(game, false);
   opened[game](LISTS[game][i]);
+}
+
+/* Each game registers how to print its answer and how to load it into the controls. */
+const answers = {};
+function showAnswer(game, on) {
+  const box = $(`#${game} .answer`), button = $(".reveal", box);
+  $(".solution", box).hidden = !on;
+  button.textContent = on ? "Hide answer" : "Show answer";
+  button.setAttribute("aria-expanded", on);
+  $("pre", box).textContent = on ? answers[game].print(LISTS[game][current[game]].answer) : "";
+}
+for (const game of Object.keys(LISTS)) {
+  $(`#${game} .reveal`).onclick = (e) => showAnswer(game, e.target.getAttribute("aria-expanded") !== "true");
+  $(`#${game} .use`).onclick = () => answers[game].use(LISTS[game][current[game]].answer);
 }
 function say(id, text, tone = "") {
   const el = $(id);
@@ -145,6 +160,14 @@ tabs.forEach((t, i) => {
   canvas.onpointerdown = (e) => { if (probe?.status === "flying") return; dragging = true; canvas.setPointerCapture(e.pointerId); drag(e); };
   canvas.onpointermove = (e) => dragging && drag(e);
   canvas.onpointerup = canvas.onpointercancel = () => (dragging = false);
+  answers.shot = {
+    print: (a) => `Angle ${a.angle}°, speed ${a.speed}`,
+    use: (a) => {
+      if (probe?.status === "flying") fire.onclick();
+      angle.value = a.angle; speed.value = a.speed; aim();
+      say("#shot-status", "Angle and speed set. Press Launch to see it fly."); fire.focus();
+    },
+  };
   opened.shot = (l) => { level = l; tries = 0; ghost = []; rest(); say("#shot-status", ""); draw(); readout(); };
 }
 
@@ -198,6 +221,10 @@ tabs.forEach((t, i) => {
   };
   $("#reset").onclick = () => { stop(); code.value = level.code; count(); draw(loadMap(level)); say("#rover-status", level.hint); };
   code.oninput = () => { if (timer) { stop(); draw(loadMap(level)); } count(); };
+  answers.rover = {
+    print: (a) => a.trimEnd(),
+    use: (a) => { stop(); code.value = a; count(); draw(loadMap(level)); say("#rover-status", "Program loaded. Press Run program to watch it."); runBtn.focus(); },
+  };
   opened.rover = (l) => { level = l; $("#reset").onclick(); };
 }
 
@@ -228,6 +255,7 @@ tabs.forEach((t, i) => {
     markDone("regex", current.regex);
   }
   input.oninput = check;
+  answers.regex = { print: (a) => a, use: (a) => { input.value = a; check(); input.focus(); } };
   opened.regex = (l) => { level = l; input.value = ""; $("#regex-goal").textContent = l.goal; $("#regex-hint").textContent = l.hint; $("#regex-hint").parentElement.open = false; check(); };
 }
 
