@@ -172,7 +172,7 @@ tabs.forEach((t, i) => {
     code.focus(); code.setSelectionRange(from, from + (lines[n - 1] || "").length);
   }
   function count() {
-    try { $("#count").textContent = `${parse(code.value).count} statements, best is ${level.par}`; }
+    try { const n = parse(code.value).count; $("#count").textContent = `${n} ${n === 1 ? "statement" : "statements"}, best is ${level.par}`; }
     catch { $("#count").textContent = `best is ${level.par} statements`; }
   }
   function stop() { clearTimeout(timer); timer = 0; runBtn.textContent = "Run program"; }
@@ -228,7 +228,7 @@ tabs.forEach((t, i) => {
     markDone("regex", current.regex);
   }
   input.oninput = check;
-  opened.regex = (l) => { level = l; input.value = ""; $("#regex-goal").textContent = l.goal; $("#regex-hint").textContent = l.hint; $("#regex details").open = false; check(); };
+  opened.regex = (l) => { level = l; input.value = ""; $("#regex-goal").textContent = l.goal; $("#regex-hint").textContent = l.hint; $("#regex-hint").parentElement.open = false; check(); };
 }
 
 for (const game of Object.keys(LISTS)) openLevel(game, Math.max(0, LISTS[game].findIndex((_, i) => !isDone(game, i))));

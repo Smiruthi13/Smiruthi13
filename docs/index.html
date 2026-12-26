@@ -22,7 +22,8 @@
 </div>
 <main>
   <section id="shot" role="tabpanel" aria-labelledby="tab-shot">
-    <div class="intro"><h2></h2><p>Bend the probe's path with gravity and dock at the yellow station. Drag from the probe to aim, or use the sliders.</p></div>
+    <div class="intro"><h2></h2><p>Fly the probe into the yellow station.</p></div>
+    <details class="how" open><summary>How to play</summary><ol><li>Drag from the probe to aim. A longer drag means a faster launch. The Angle and Speed sliders do the same job.</li><li>The dotted line shows only the first second of the flight. After that, the planets' gravity bends the path.</li><li>Press Launch. Don't hit a planet or drift off the map.</li><li>If you miss, your last path stays on the map. Change the angle or speed a little and launch again.</li><li>New to this? On Around the giant, try angle -66 and speed 100.</li></ol></details>
     <canvas id="field" width="960" height="540" role="img" aria-label="Space map with the probe, planets and station"></canvas>
     <div class="controls">
       <label>Angle <output id="angle-out"></output><input id="angle" type="range" min="-180" max="180" step="0.5" value="30"></label>
@@ -36,7 +37,8 @@
   </section>
 
   <section id="rover" role="tabpanel" aria-labelledby="tab-rover" hidden>
-    <div class="intro"><h2></h2><p>Write a program that collects every sample and ends at base.</p></div>
+    <div class="intro"><h2></h2><p>Write a program that collects every yellow sample and stops on the green base.</p></div>
+    <details class="how" open><summary>How to play</summary><ol><li>The pink tip shows which way the rover faces. <code>forward()</code> moves one square and <code>forward(3)</code> moves three.</li><li><code>left()</code> and <code>right()</code> turn the rover on the spot. They don't move it.</li><li>Use <code>repeat (4) { }</code> to run the commands inside the braces four times.</li><li>Use <code>while (clear()) { }</code> to keep going until something blocks the way, and <code>if (clear()) { } else { }</code> to choose.</li><li>Press Run program. If it fails, the message names the line to fix.</li><li>To get the best score, solve the level in as few statements as you can.</li></ol></details>
     <div class="split">
       <div class="map" role="img"></div>
       <div class="edit">
@@ -47,11 +49,13 @@
     </div>
     <p class="status" id="rover-status" role="status"></p>
     <nav class="levels" aria-label="Rover levels"></nav>
-    <details><summary>Commands</summary><p><code>forward()</code> <code>forward(3)</code> <code>left()</code> <code>right()</code></p><p><code>repeat (4) { }</code> <code>while (clear()) { }</code> <code>if (clear()) { } else { }</code></p><p>Sensors: <code>clear()</code> <code>clearLeft()</code> <code>clearRight()</code> <code>base()</code>. Put <code>not</code> in front to flip one.</p></details>
+    <details><summary>All commands and sensors</summary><p><code>forward()</code> <code>forward(3)</code> <code>left()</code> <code>right()</code></p><p><code>repeat (4) { }</code> <code>while (clear()) { }</code> <code>if (clear()) { } else { }</code></p><p>Sensors: <code>clear()</code> is true when the square ahead is free. <code>clearLeft()</code> and <code>clearRight()</code> check the sides. <code>base()</code> is true when the rover is on the base. Put <code>not</code> in front to flip one, as in <code>while (not base()) { }</code>.</p></details>
   </section>
 
   <section id="regex" role="tabpanel" aria-labelledby="tab-regex" hidden>
     <div class="intro"><h2></h2><p id="regex-goal"></p></div>
+    <details class="how" open><summary>How to play</summary><ol><li>Type a regular expression, a pattern that describes text. Leave out the slashes.</li><li>It must match every signal under Should match and nothing under Should not match.</li><li>The lists update as you type. A green edge is correct, a red edge still needs work, and the matched text is highlighted.</li><li>When every edge is green, the level is solved. Pick the next one below.</li></ol></details>
+    <details><summary>Pattern cheat sheet</summary><dl class="cheat"><div><dt><code>\d</code></dt><dd>any digit</dd></div><div><dt><code>\w</code></dt><dd>any letter, digit or underscore</dd></div><div><dt><code>.</code></dt><dd>any character</dd></div><div><dt><code>[a-f]</code></dt><dd>one character from a to f</dd></div><div><dt><code>+</code></dt><dd>one or more of the item before it</dd></div><div><dt><code>{6}</code></dt><dd>exactly six of the item before it</dd></div><div><dt><code>^ and $</code></dt><dd>the start and end of the text</dd></div><div><dt><code>(a|b)</code></dt><dd>a or b, as a group</dd></div><div><dt><code>\1</code></dt><dd>the same text group 1 matched</dd></div><div><dt><code>\b</code></dt><dd>the edge of a word</dd></div><div><dt><code>(?!x)</code></dt><dd>not followed by x</dd></div></dl></details>
     <label for="pattern">Your pattern</label>
     <div class="pattern"><span aria-hidden="true">/</span><input id="pattern" spellcheck="false" autocapitalize="off" autocomplete="off"><span aria-hidden="true">/</span></div>
     <p class="status" id="regex-status" role="status"></p>

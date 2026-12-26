@@ -36,6 +36,16 @@ output,dd,code,textarea,.pattern,.signals li,#count{font-family:"Fira Code",Cons
 .levels .done::after{content:" ✓";color:var(--mint)}
 details{margin-top:20px;color:var(--soft)}
 summary{cursor:pointer;color:var(--text);padding-block:6px}
+.how{margin:0 0 20px;color:var(--text)}
+.how+details{margin:-8px 0 20px}
+.how summary{font-weight:600}
+.how ol{margin:4px 0 0;padding-left:1.4em;max-width:72ch}
+.how li{margin-bottom:4px}
+.how li::marker{color:var(--lamp)}
+.cheat{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:4px 28px;margin:6px 0 0}
+.cheat div{display:grid;grid-template-columns:6.5em 1fr}
+.cheat dt code{color:var(--lamp)}
+.cheat dd{margin:0;font:inherit}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .split>*{min-width:0}
 .map{display:grid;align-self:start;background:var(--deep);border-radius:14px;padding:10px;position:relative}

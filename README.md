@@ -14,29 +14,32 @@
 
 <h2 align="center">🕹️ Play in your browser</h2>
 
-| Game | What you do |
-| :-- | :-- |
-| [**Slingshot**](https://smiruthi13.github.io/Smiruthi13/#shot) | Use planets' gravity to curve a probe into its station |
-| [**Rover code**](https://smiruthi13.github.io/Smiruthi13/#rover) | Write a small program with loops and sensors to drive a rover |
-| [**Regex receiver**](https://smiruthi13.github.io/Smiruthi13/#regex) | Write a pattern that catches the signals and ignores the noise |
+<p align="center">Three free games. Nothing to install and no sign-in.</p>
 
-<h2 align="center">🛰️ Drive this rover</h2>
+### [🪐 Slingshot](https://smiruthi13.github.io/Smiruthi13/#shot)
 
-<p align="center">Everyone who visits shares one rover. Pick a direction, press <b>Create</b> on the page that opens, and help it reach the star.</p>
+**Goal:** fly the probe into the yellow station. There are 5 levels.
 
-<!-- rover:start -->
-<p align="center">
-  <img src="game/board-2.svg" width="620" alt="Sector 1: the rover, meteors and the star">
-</p>
+1. Drag from the probe to aim. A longer drag means a faster launch. You can also use the Angle and Speed sliders.
+2. The dotted line shows only the first second of the flight, so plan for the planets' gravity to bend the rest.
+3. Press **Launch**. If you miss, your last path stays on the map so you can adjust and try again.
 
-<p align="center">
-  <a href="https://github.com/Smiruthi13/Smiruthi13/issues/new?title=rover%7Cleft&body=Press%20Create%20and%20the%20rover%20will%20move%20in%20about%20a%20minute."><b>⬅️ Left</b></a> &nbsp;&nbsp; <a href="https://github.com/Smiruthi13/Smiruthi13/issues/new?title=rover%7Cup&body=Press%20Create%20and%20the%20rover%20will%20move%20in%20about%20a%20minute."><b>⬆️ Up</b></a> &nbsp;&nbsp; <a href="https://github.com/Smiruthi13/Smiruthi13/issues/new?title=rover%7Cdown&body=Press%20Create%20and%20the%20rover%20will%20move%20in%20about%20a%20minute."><b>⬇️ Down</b></a> &nbsp;&nbsp; <a href="https://github.com/Smiruthi13/Smiruthi13/issues/new?title=rover%7Cright&body=Press%20Create%20and%20the%20rover%20will%20move%20in%20about%20a%20minute."><b>➡️ Right</b></a>
-</p>
+### [🤖 Rover code](https://smiruthi13.github.io/Smiruthi13/#rover)
 
-<p align="center">Sector 1. 2 moves so far. Shortest route from here: 14.</p>
+**Goal:** write a program that collects every yellow sample and stops on the green base. There are 4 levels.
 
-<p align="center">Latest drivers: <a href="https://github.com/Smiruthi13">Smiruthi13</a> (right), <a href="https://github.com/Smiruthi13">Smiruthi13</a> (up)</p>
-<!-- rover:end -->
+1. Type commands such as `forward(3)`, `left()` and `right()`, one per line.
+2. Use `repeat (4) { }` for repeated moves, and `while (clear()) { }` to keep going until something is in the way.
+3. Press **Run program**. If something goes wrong, the game tells you which line to fix.
+4. For an extra challenge, match the best statement count.
+
+### [📡 Regex receiver](https://smiruthi13.github.io/Smiruthi13/#regex)
+
+**Goal:** write one regular expression that matches every signal on the left and none on the right. There are 6 levels.
+
+1. Type a pattern in the box. For example, `\d` matches any digit.
+2. Watch the lists update as you type. Green is correct, red still needs work, and the matched text is highlighted.
+3. The level is solved when every signal is green. Open **Show a hint** if you get stuck.
 
 <h2 align="center">🟡 Pac-Man Contribution Graph</h2>
 
