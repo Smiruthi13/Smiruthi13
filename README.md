@@ -26,14 +26,16 @@
 
 <!-- rover:start -->
 <p align="center">
-  <img src="game/board-0.svg" width="620" alt="Sector 1: the rover, meteors and the star">
+  <img src="game/board-1.svg" width="620" alt="Sector 1: the rover, meteors and the star">
 </p>
 
 <p align="center">
   <a href="https://github.com/Smiruthi13/Smiruthi13/issues/new?title=rover%7Cleft&body=Press%20Create%20and%20the%20rover%20will%20move%20in%20about%20a%20minute."><b>⬅️ Left</b></a> &nbsp;&nbsp; <a href="https://github.com/Smiruthi13/Smiruthi13/issues/new?title=rover%7Cup&body=Press%20Create%20and%20the%20rover%20will%20move%20in%20about%20a%20minute."><b>⬆️ Up</b></a> &nbsp;&nbsp; <a href="https://github.com/Smiruthi13/Smiruthi13/issues/new?title=rover%7Cdown&body=Press%20Create%20and%20the%20rover%20will%20move%20in%20about%20a%20minute."><b>⬇️ Down</b></a> &nbsp;&nbsp; <a href="https://github.com/Smiruthi13/Smiruthi13/issues/new?title=rover%7Cright&body=Press%20Create%20and%20the%20rover%20will%20move%20in%20about%20a%20minute."><b>➡️ Right</b></a>
 </p>
 
-<p align="center">Sector 1. 0 moves so far. Shortest route from here: 16.</p>
+<p align="center">Sector 1. 1 moves so far. Shortest route from here: 15.</p>
+
+<p align="center">Latest drivers: <a href="https://github.com/Smiruthi13">Smiruthi13</a> (up)</p>
 <!-- rover:end -->
 
 <h2 align="center">🟡 Pac-Man Contribution Graph</h2>
