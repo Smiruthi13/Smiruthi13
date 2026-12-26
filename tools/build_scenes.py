@@ -7,7 +7,7 @@ import random
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parent.parent / "docs"
-PHRASES = ["AI tools", "web apps", "computer vision projects", "drone simulations"]
+PHRASES = ["AI tools", "web applications", "computer vision projects", "simulations"]
 SANS = '-apple-system,"Segoe UI",Helvetica,Arial,sans-serif'
 MONO = 'ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace'
 SKY = ('<linearGradient id="sky" x2="1" y2="1"><stop stop-color="#120d2c"/><stop offset=".55" stop-color="#1f1548"/>'
@@ -59,7 +59,7 @@ def banner():
              f'<circle cx="880" cy="118" r="138" fill="none" stroke="#6b56a8" stroke-dasharray="2 8"/>'
              f'<g transform="translate(880 118)">{ring(1)}<circle r="58" fill="#e8475f"/><path d="M-57 -12C-20 4 20 4 56 -16M-54 20C-16 36 24 34 53 18" stroke="#ff9f80" stroke-width="10" fill="none"/>{ring(0)}'
              f'<g class="orb"><circle cx="138" r="13" fill="#58c4e8"/></g></g>')
-    return svg(1050, 230, "Smiruthi. I build AI tools, web apps, computer vision projects and drone simulations.", "".join(css),
+    return svg(1050, 230, "Smiruthi. I build AI tools, web applications, computer vision projects and simulations.", "".join(css),
                stars(120, 1050, 230, 5, (45, 45, 590, 190)) + scene + f'<text x="{x0 - 3}" y="112" class="n">Smiruthi</text>'
                f'<text x="{x0}" y="172" class="m" fill="#c3b9e4" textLength="{cw * 7}">I build</text>' + "".join(body))
 
