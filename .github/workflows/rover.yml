@@ -1,0 +1,41 @@
+name: Drive the rover
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+# One run at a time. Each run handles every waiting move, so none are lost.
+concurrency:
+  group: rover
+
+jobs:
+  move:
+    if: startsWith(github.event.issue.title, 'rover|')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Apply waiting moves
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          gh issue list --state open --limit 50 --json number,title,author \
+            --jq 'sort_by(.number)[] | select(.title | startswith("rover|")) | [.number, .author.login, .title] | @tsv' > "$RUNNER_TEMP/moves.tsv"
+          while IFS=$'\t' read -r number login title; do
+            reply=$(python3 game/rover.py move "$title" "$login")
+            git add -A game README.md
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Rover move from #$number"
+              git push -q origin HEAD:main
+            fi
+            gh issue close "$number" --comment "$reply" < /dev/null
+          done < "$RUNNER_TEMP/moves.tsv"

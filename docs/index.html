@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smiruthi's space arcade</title>
+<meta name="description" content="Three browser games about orbital physics, programming and regular expressions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Gabarito:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Smiruthi's space arcade</h1>
+  <a href="https://github.com/Smiruthi13">Back to my GitHub</a>
+</header>
+<div class="tabs" role="tablist" aria-label="Games">
+  <button role="tab" id="tab-shot" aria-controls="shot">Slingshot <span></span></button>
+  <button role="tab" id="tab-rover" aria-controls="rover">Rover code <span></span></button>
+  <button role="tab" id="tab-regex" aria-controls="regex">Regex receiver <span></span></button>
+</div>
+<main>
+  <section id="shot" role="tabpanel" aria-labelledby="tab-shot">
+    <div class="intro"><h2></h2><p>Bend the probe's path with gravity and dock at the yellow station. Drag from the probe to aim, or use the sliders.</p></div>
+    <canvas id="field" width="960" height="540" role="img" aria-label="Space map with the probe, planets and station"></canvas>
+    <div class="controls">
+      <label>Angle <output id="angle-out"></output><input id="angle" type="range" min="-180" max="180" step="0.5" value="30"></label>
+      <label>Speed <output id="speed-out"></output><input id="speed" type="range" min="60" max="320" step="1" value="180"></label>
+      <button class="go" id="fire">Launch</button>
+    </div>
+    <p class="status" id="shot-status" role="status"></p>
+    <dl class="readout"><div><dt>Speed</dt><dd id="r-speed"></dd></div><div><dt>Flight time</dt><dd id="r-time"></dd></div><div><dt>Energy change</dt><dd id="r-energy"></dd></div><div><dt>Launches</dt><dd id="r-tries"></dd></div></dl>
+    <nav class="levels" aria-label="Slingshot levels"></nav>
+    <details><summary>How the physics works</summary><p>Each body pulls the probe with acceleration m/d². The path is integrated 120 times a second with velocity Verlet, which keeps total energy nearly constant around fixed planets. A moving moon can add or remove energy. That is a real gravity assist.</p></details>
+  </section>
+
+  <section id="rover" role="tabpanel" aria-labelledby="tab-rover" hidden>
+    <div class="intro"><h2></h2><p>Write a program that collects every sample and ends at base.</p></div>
+    <div class="split">
+      <div class="map" role="img"></div>
+      <div class="edit">
+        <label for="code">Your program</label>
+        <textarea id="code" rows="13" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+        <div class="row"><button class="go" id="run">Run program</button><button id="reset">Reset code</button><span id="count"></span></div>
+      </div>
+    </div>
+    <p class="status" id="rover-status" role="status"></p>
+    <nav class="levels" aria-label="Rover levels"></nav>
+    <details><summary>Commands</summary><p><code>forward()</code> <code>forward(3)</code> <code>left()</code> <code>right()</code></p><p><code>repeat (4) { }</code> <code>while (clear()) { }</code> <code>if (clear()) { } else { }</code></p><p>Sensors: <code>clear()</code> <code>clearLeft()</code> <code>clearRight()</code> <code>base()</code>. Put <code>not</code> in front to flip one.</p></details>
+  </section>
+
+  <section id="regex" role="tabpanel" aria-labelledby="tab-regex" hidden>
+    <div class="intro"><h2></h2><p id="regex-goal"></p></div>
+    <label for="pattern">Your pattern</label>
+    <div class="pattern"><span aria-hidden="true">/</span><input id="pattern" spellcheck="false" autocapitalize="off" autocomplete="off"><span aria-hidden="true">/</span></div>
+    <p class="status" id="regex-status" role="status"></p>
+    <div class="split signals"><div><h3>Should match</h3><ul id="yes"></ul></div><div><h3>Should not match</h3><ul id="no"></ul></div></div>
+    <nav class="levels" aria-label="Regex levels"></nav>
+    <details><summary>Show a hint</summary><p id="regex-hint"></p></details>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

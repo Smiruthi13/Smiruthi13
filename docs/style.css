@@ -1,0 +1,58 @@
+:root{--sky:#1b1440;--deep:#120d2c;--plum:#33205f;--line:#5b4694;--lamp:#ffc65c;--coral:#ff7d93;--mint:#74e0b4;--text:#f3f0fa;--soft:#c3b9e4;color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--sky);color:var(--text);font:400 1.0625rem/1.5 Gabarito,"Trebuchet MS",sans-serif}
+header,.tabs,main{max-width:1040px;margin-inline:auto;padding-inline:20px}
+header{display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between;align-items:baseline;padding-top:24px}
+h1{font-size:1.75rem;font-weight:800;margin:0;line-height:1.2}
+h2{font-size:1.5rem;font-weight:800;margin:0;line-height:1.25}
+h3{font-size:1.0625rem;font-weight:600;margin:0 0 8px}
+p{margin:4px 0 0;max-width:68ch}
+a{color:var(--lamp)}
+button,input,textarea{font:inherit;color:inherit}
+button{background:var(--plum);border:0;border-radius:10px;padding:10px 16px;min-height:44px;cursor:pointer}
+button:hover{background:#44307a}
+button:disabled{opacity:.5;cursor:default}
+.go,.go:hover{background:var(--lamp);color:#261a05;font-weight:600}
+:focus-visible{outline:3px solid var(--lamp);outline-offset:3px}
+.tabs{display:flex;gap:4px;margin-top:20px;border-bottom:2px solid var(--plum);overflow-x:auto;scrollbar-width:none}
+.tabs button{background:none;border-radius:10px 10px 0 0;font-weight:600;white-space:nowrap;color:var(--soft)}
+.tabs button:focus-visible{outline-offset:-3px}
+.tabs button[aria-selected=true]{background:var(--plum);color:var(--text)}
+.tabs span{font-weight:400;color:var(--lamp);margin-left:4px}
+main{padding-block:24px 56px}
+main section{scroll-margin-top:600px}
+.intro{margin-bottom:16px}
+canvas{display:block;width:100%;height:auto;background:var(--deep);border-radius:14px;touch-action:none;cursor:crosshair}
+.controls{display:grid;grid-template-columns:1fr 1fr auto;gap:20px;align-items:end;margin-top:16px}
+.controls input{display:block;width:100%;height:32px;accent-color:var(--lamp)}
+output,dd,code,textarea,.pattern,.signals li,#count{font-family:"Fira Code",Consolas,monospace;font-size:.9375rem;font-variant-numeric:tabular-nums}
+.status{min-height:1.6em;margin-block:14px;font-weight:600}
+.status.good{color:var(--mint)}.status.bad{color:var(--coral)}
+.readout{display:flex;flex-wrap:wrap;gap:8px 36px;margin:0 0 18px}
+.readout dt{color:var(--soft)}.readout dd{margin:0}
+.levels{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.levels button[aria-current]{box-shadow:inset 0 0 0 2px var(--lamp)}
+.levels .done::after{content:" ✓";color:var(--mint)}
+details{margin-top:20px;color:var(--soft)}
+summary{cursor:pointer;color:var(--text);padding-block:6px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.split>*{min-width:0}
+.map{display:grid;align-self:start;background:var(--deep);border-radius:14px;padding:10px;position:relative}
+.cell{aspect-ratio:1;display:grid;place-items:center}
+.cell.floor{background:#2a1d55;box-shadow:inset 0 0 0 1px var(--deep)}
+.cell.rock::before{content:"";width:62%;height:56%;background:#4a3b78;border-radius:46% 54% 40% 60%/58% 44% 56% 42%}
+.cell.base{box-shadow:inset 0 0 0 3px var(--mint)}
+.cell svg{width:74%;height:74%;display:block}
+textarea{width:100%;resize:vertical;background:var(--deep);border:2px solid var(--line);border-radius:10px;padding:12px;line-height:1.6;tab-size:2;margin-top:6px}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:10px}
+.pattern{display:flex;align-items:center;gap:8px;background:var(--deep);border:2px solid var(--line);border-radius:10px;padding:4px 14px;margin-top:6px}
+.pattern:focus-within{border-color:var(--lamp)}
+.pattern input{flex:1;min-width:0;background:none;border:0;outline:0;font-size:1.125rem;min-height:44px}
+.pattern span{color:var(--soft)}
+.signals ul{list-style:none;padding:0;margin:0}
+.signals li{display:flex;justify-content:space-between;gap:12px;padding:9px 12px;border-left:4px solid var(--line);background:var(--deep);margin-bottom:6px;overflow-wrap:anywhere}
+.signals li.ok{border-color:var(--mint)}.signals li.wrong{border-color:var(--coral)}
+.signals mark{background:var(--lamp);color:#261a05;border-radius:3px}
+.signals small{font:400 .875rem Gabarito,sans-serif;color:var(--soft);white-space:nowrap}
+@media(max-width:700px){.controls,.split{grid-template-columns:1fr}.controls{gap:12px}.tabs button{padding-inline:12px}}
