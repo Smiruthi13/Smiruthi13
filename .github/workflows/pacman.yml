@@ -18,14 +18,14 @@ jobs:
 
     steps:
       - name: Generate Pac-Man SVG
-        uses: abozanona/pacman-contribution-graph@main
+        uses: abozanona/pacman-contribution-graph@bc7765a57df09cd9ad4fafa082319d91fbc6bd68 # main, 2026-12-23
         with:
           github_user_name: ${{ github.repository_owner }}
           games: 'pacman'
           hide_month_labels: 'false'
 
       - name: Publish SVGs
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+        uses: crazy-max/ghaction-github-pages@c0d7ff0487ee0415efb7f32dab10ea880330b1dd # v3.1.0
         with:
           target_branch: output
           build_dir: dist
